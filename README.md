@@ -1,15 +1,10 @@
-# Atlas
+![Atlas · Diseño de software](portada.png)
 
-De una frase de negocio a un repo con especificación funcional, arquitectura y backlog priorizado —
-listo para que un agente de código lo tome como input. Pipeline de 3 roles LLM con validación
-estructural entre etapas, sin framework de agentes, sin base de datos, sin UI.
+**De una idea de negocio a una especificación que un equipo pueda revisar.**
 
-## El problema
+[Ejemplo de una veterinaria](docs/atlas/examples/veterinaria/GOLDEN_CASE.md) · [Arquitectura](docs/atlas/ARCHITECTURE.md) · [Validaciones](atlas/validator.py)
 
-El gap entre "tengo una idea de negocio" y "algo que un equipo puede construir" es un dolor real de
-developers independientes y PyMEs: el cliente tiene la idea, nadie tiene la spec. Atlas automatiza esa
-primera pasada — no reemplaza al analista funcional, le da un punto de partida trazable en minutos en
-vez de en días.
+Atlas recibe una frase desde la terminal. Tres roles de IA elaboran los requisitos, ordenan las tareas y proponen una arquitectura. Entre etapas, Python valida la estructura de los documentos. El equipo todavía debe confirmar los supuestos con el cliente.
 
 ## Antes / después
 
